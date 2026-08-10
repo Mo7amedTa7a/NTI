@@ -5,7 +5,7 @@
 }
 
 .container{
-    padding-top: 10px;
+    padding-top: 80px;
 }
 .empty{
     text-align: center;
@@ -47,13 +47,14 @@
 
 .header-bar{
     display: flex;
+    width: 100%;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 20px;
     border-bottom: 1px solid #0c3ba1;
     background: #ffffff;
     padding:5px 20px;
-    position: sticky;
+    position: fixed;
     top: 0;
     z-index: 99;
 }
