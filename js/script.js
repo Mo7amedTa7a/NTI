@@ -12,6 +12,7 @@ const allData = async () => {
     return data;
   } catch (e) {
     console.log("Error", e);
+    return []
   }
 };
 
